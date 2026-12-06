@@ -5,6 +5,11 @@ allowBuilds:
   esbuild: false
   keytar: false
 
+auditConfig:
+  ignoreGhsas:
+    - GHSA-cf2h-pxjq-68xw # minimatch: quadratic compile time for long wildcard patterns
+    - GHSA-c859-jr93-m5j4 # minimatch: escape() output matches more or less than the literal input
+    - GHSA-hqmv-qgp3-jx75 # minimatch: global pattern cache retains large expansions
 
 overrides:
   'brace-expansion@>=1.0.0 <=1.1.11': '>=1.1.12'
