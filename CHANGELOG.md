@@ -1,5 +1,9 @@
 # Change Log
 
+## [1.10.2] (pre-release)
+- Update dependencies.
+- Publish to the VS Code Marketplace via trusted publishing. (no functional changes)
+
 ## [1.10.1]
 - Change default model to GPT-6.1 Sol. (previous default GPT-5.5 was deprecated)
 
