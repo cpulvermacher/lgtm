@@ -37,4 +37,4 @@ gh release create "${TAG}" \
     -n "$CHANGELOG"
 
 echo "Publishing to VS Code Marketplace..."
-npx vsce publish --no-dependencies --no-git-tag-version --no-update-package-json $VSCE_OPTS "$VERSION"
+npx vsce publish --oidc --no-dependencies --no-git-tag-version --no-update-package-json $VSCE_OPTS "$VERSION"
